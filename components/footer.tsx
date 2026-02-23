@@ -46,9 +46,7 @@ export function Footer() {
               `,
             }}
           >
-            {"<"}
-            <span className="text-indigo-600">Dev</span>
-            {" />"}
+            <span className="text-indigo-600">GK</span>
           </a>
 
           {/* Navigation */}

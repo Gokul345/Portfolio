@@ -43,7 +43,7 @@ export const projects: Project[] = [
       "A secure password management application that allows users to store and manage their credentials in an encrypted vault. The system features user authentication, encrypted storage, and a user-friendly interface for adding, editing, and retrieving passwords. It emphasizes security best practices while providing a seamless user experience.",
     shortDescription: "Secure password management with encrypted storage and intuitive interface.",
     techStack: ["Python", "Flask", "SQL", "HTML", "CSS", "JavaScript", "Cryptography Libraries"],
-    thumbnail: "/images/projects/password-manager/thumbnail.png",    
+    thumbnail: "/images/projects/Password-Manager/thumbnail.png",    
     githubUrl: "https://github.com/Gokul345/Password-Manager.git",
   },
 {

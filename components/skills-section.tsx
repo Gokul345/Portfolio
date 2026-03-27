@@ -13,7 +13,7 @@ const iconMap: Record<string, React.ReactNode> = {
 };
 
 /* =========================
-   Skill Card (Equal Size)
+   Skill Card
 ========================= */
 function SkillCard({
   category,
@@ -61,16 +61,14 @@ function SkillCard({
       <div className="space-y-6">
         {category.skills.map((skill) => (
           <div key={skill.name}>
-            <div className="mb-2 flex items-center justify-between">
+            <div className="mb-2">
               <span className="text-sm font-medium text-slate-700">
                 {skill.name}
               </span>
-              <span className="text-sm font-semibold text-indigo-600">
-                {skill.level}%
-              </span>
             </div>
 
-            <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-200">
+            {/* ONLY BAR (no grey background) */}
+            <div className="h-2.5 w-full">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-indigo-500 to-blue-500 transition-all duration-1000"
                 style={{
@@ -100,12 +98,10 @@ export function SkillsSection() {
         {/* Background Gradient */}
         <div className="absolute inset-0 -z-50 bg-gradient-to-br from-[#f8fafc] via-[#eef2f7] to-[#e2e8f0]" />
 
-        {/* ===== Subtle 3D Clay Background ===== */}
-
-        {/* Left Floating Orb */}
+        {/* Left Orb */}
         <div className="absolute left-[-180px] top-24 w-[480px] h-[480px] rounded-full bg-[#dbeafe] shadow-[40px_40px_80px_rgba(0,0,0,0.08),-20px_-20px_40px_rgba(255,255,255,0.8)]" />
 
-        {/* Right Floating Block (Safe from Bottom) */}
+        {/* Right Block */}
         <div className="absolute right-[-120px] bottom-[220px] w-[380px] h-[260px] rounded-3xl bg-[#c7d2fe] rotate-12 shadow-[30px_30px_70px_rgba(0,0,0,0.1),-15px_-15px_30px_rgba(255,255,255,0.6)]" />
 
         {/* Content */}
@@ -125,7 +121,7 @@ export function SkillsSection() {
             </p>
           </div>
 
-          {/* Equal Size Grid */}
+          {/* Grid */}
           <div className="grid gap-10 md:grid-cols-3">
             {skillCategories.map((cat, i) => (
               <SkillCard key={cat.title} category={cat} index={i} />
